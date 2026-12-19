@@ -1,0 +1,5 @@
+AugmentedCluster,Customers,Recency_median,Frequency_median,Monetary_median
+0,24,16.0,2.0,35.4
+1,24,100.0,6.0,576.3
+2,24,8.0,8.0,3049.44
+3,24,150.0,2.0,35.4
